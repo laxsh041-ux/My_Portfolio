@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lakshmi S D">
+
+  <title>Lakshmi S D | Digital Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+
+  <style>
+    /* Hero section without profile box */
+    .hero-grid {
+      grid-template-columns: 1fr !important;
+    }
+
+    /* Three featured projects */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .project-card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .project-body {
+      flex: 1;
+    }
+
+    .project-art {
+      min-height: 180px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 25px;
+    }
+
+    .project-symbol {
+      font-size: 55px;
+      text-align: center;
+    }
+
+    @media(max-width: 900px) {
+      .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media(max-width: 600px) {
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a class="logo" href="#home">My Portfolio<span>.</span></a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Internship</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HOME SECTION -->
+    <section class="hero section" id="home">
+
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <p class="eyebrow">
+            <span class="status-dot"></span>
+        
+          </p>
+
+          <h1>
+            Hello, I'm
+            <span class="gradient-text">Lakshmi S D</span>
+          </h1>
+
+          <h2>Aspiring AI &amp; Technology Professional</h2>
+
+          <p class="hero-description">
+            Motivated and enthusiastic B.Sc. Computer Science with
+            Artificial Intelligence student with knowledge of Python,
+            Machine Learning and Data Analysis. I enjoy learning,
+            solving problems and building practical technology solutions.
+          </p>
+
+          <div class="hero-actions">
+
+            <a class="button button-primary" href="#projects">
+              Explore My Projects <span>↗</span>
+            </a>
+
+            <a class="button button-secondary" href="#contact">
+              Contact Me
+            </a>
+
+          </div>
+
+          <div class="hero-note">
+            <span>Chennai, Tamil Nadu</span>
+            <span class="note-divider"></span>
+            <span>UG 2024 – 2027</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section section-soft" id="about">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">GET TO KNOW ME</p>
+
+          <h2>
+            About <span class="gradient-text">Me</span>
+          </h2>
+
+          <p>My background, strengths and career objective.</p>
+
+        </div>
+
+        <div class="about-grid">
+
+          <div class="about-copy">
+
+            <h3>Motivated learner with an interest in AI.</h3>
+
+            <p>
+              I am a motivated and enthusiastic B.Sc. Computer Science
+              with Artificial Intelligence student with knowledge of
+              Python, Machine Learning and Data Analysis.
+              I possess analytical, problem-solving and teamwork skills.
+            </p>
+
+            <p>
+              I am seeking an opportunity to gain practical experience,
+              enhance my technical expertise and contribute effectively
+              to organizational growth.
+            </p>
+
+          </div>
+
+          <div class="info-card">
+
+            <div class="info-row">
+              <span>Name</span>
+              <strong>Lakshmi S D</strong>
+            </div>
+
+            <div class="info-row">
+              <span>Degree</span>
+              <strong>B.Sc. Computer Science with AI</strong>
+            </div>
+
+            <div class="info-row">
+              <span>College</span>
+              <strong>DRBCCC Hindu College</strong>
+            </div>
+
+            <div class="info-row">
+              <span>Study Period</span>
+              <strong>2024 – 2027</strong>
+            </div>
+
+            <div class="info-row">
+              <span>Location</span>
+              <strong>Chennai, Tamil Nadu</strong>
+            </div>
+
+            <div class="info-row">
+              <span>Email</span>
+              <strong>
+                <a href="mailto:laxsh041@gmail.com">
+                  laxsh041@gmail.com
+                </a>
+              </strong>
+            </div>
+
+            <div class="info-row">
+              <span>Phone</span>
+              <strong>
+                <a href="tel:+917200265396">
+                  +91 7200265396
+                </a>
+              </strong>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EDUCATION SECTION -->
+    <section class="section" id="education">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+
+          <h2>
+            <span class="gradient-text">Education</span>
+          </h2>
+
+          <p>The academic journey behind my technical foundation.</p>
+
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-card">
+
+              <span class="date-label">
+                2024 – 2027 · PURSUING
+              </span>
+
+              <h3>
+                Bachelor of Science – Computer Science with Artificial Intelligence
+              </h3>
+
+              <p class="institution">
+                DRBCCC Hindu College · Pattabiram
+              </p>
+
+              <p>
+                Currently pursuing undergraduate studies with a focus
+                on Computer Science and Artificial Intelligence.
+              </p>
+
+            </div>
+          </article>
+
+
+          <article class="timeline-item">
+
+            <div class="timeline-marker"></div>
+
+            <div class="timeline-card">
+
+              <span class="date-label">2022 – 2024</span>
+
+              <h3>Higher Secondary Certificate (HSC)</h3>
+
+              <p class="institution">
+                Jaya Matriculation Higher Secondary School · Thiruninravur
+              </p>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section section-soft" id="skills">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">MY TOOLKIT</p>
+
+          <h2>
+            Technical <span class="gradient-text">Skills</span>
+          </h2>
+
+          <p>
+            Technologies and strengths I have developed through
+            learning and practice.
+          </p>
+
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card">
+            <div class="skill-icon">Py</div>
+            <h3>Python</h3>
+            <p>Programming</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">DB</div>
+            <h3>MySQL</h3>
+            <p>Database Management</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">Mg</div>
+            <h3>MongoDB</h3>
+            <p>Basics</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">ML</div>
+            <h3>Machine Learning</h3>
+            <p>ML Concepts and Applications</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">GH</div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version Control</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">H/C</div>
+            <h3>HTML &amp; CSS</h3>
+            <p>Web Development</p>
+          </article>
+
+        </div>
+
+        <div class="soft-skills">
+
+          <h3>Soft Skills</h3>
+
+          <div class="tag-list">
+            <span>Leadership</span>
+            <span>Problem-Solving</span>
+            <span>Communication</span>
+            <span>Teamwork</span>
+            <span>Time Management</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- INTERNSHIP SECTION -->
+    <section class="section" id="experience">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">PRACTICAL EXPERIENCE</p>
+
+          <h2>
+            My <span class="gradient-text">Internship</span>
+          </h2>
+
+          <p>
+            Experience gained through a one-month Machine Learning internship.
+          </p>
+
+        </div>
+
+        <article class="experience-card">
+
+          <div class="experience-head">
+
+            <div>
+
+              <p class="project-type">ONE-MONTH INTERNSHIP</p>
+
+              <h3>BICS GLOBAL</h3>
+
+              <p class="institution">
+                Ambattur · Machine Learning
+              </p>
+
+            </div>
+
+            <span class="duration-pill">1 Month</span>
+
+          </div>
+
+          <div class="experience-project">
+
+            <span>PROJECT</span>
+
+            <h4>
+              Job Recommendation System using Machine Learning
+            </h4>
+
+          </div>
+
+          <h4 class="responsibility-title">Responsibilities</h4>
+
+          <ul class="responsibility-list">
+
+            <li>Worked on a machine-learning-based project.</li>
+
+            <li>
+              Developed a Job Recommendation System using
+              Machine Learning techniques.
+            </li>
+
+            <li>
+              Collected and preprocessed job-related datasets.
+            </li>
+
+            <li>
+              Applied data analysis and feature extraction techniques.
+            </li>
+
+            <li>
+              Implemented recommendation logic to suggest
+              relevant job opportunities.
+            </li>
+
+            <li>
+              Tested and evaluated system performance.
+            </li>
+
+          </ul>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section section-soft" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">WHAT I HAVE WORKED ON</p>
+
+          <h2>
+            Featured <span class="gradient-text">Projects</span>
+          </h2>
+
+          <p>
+            Exploring practical solutions through Machine Learning
+            and Full Stack Development.
+          </p>
+
+        </div>
+
+
+        <div class="project-grid">
+
+
+          <!-- PROJECT 1: LOAN APPROVAL -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+
+              <span>01 / PROJECT</span>
+
+              <div class="project-symbol">🏦</div>
+
+              <small>MACHINE LEARNING · PREDICTION</small>
+
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">
+                MACHINE LEARNING PROJECT
+              </p>
+
+              <h3>Loan Approval Prediction</h3>
+
+              <p>
+                A Machine Learning-based system designed to predict
+                whether a loan application can be approved or rejected.
+                The system analyses applicant information such as
+                income, credit history, loan amount and other factors
+                to support the prediction process.
+              </p>
+
+              <div class="tag-list">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Data Analysis</span>
+                <span>Prediction</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 2: SMART CITY -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+
+              <span>02 / PROJECT</span>
+
+              <div class="project-symbol">🏙️</div>
+
+              <small>FULL STACK · WEB DEVELOPMENT</small>
+
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">
+                FULL STACK PROJECT
+              </p>
+
+              <h3>Smart City System</h3>
+
+              <p>
+                A Smart City web application designed to support
+                sustainable urban development. It focuses on
+                presenting useful city-related information and
+                improving accessibility to smart services through
+                a user-friendly web interface.
+              </p>
+
+              <div class="tag-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Database</span>
+                <span>Full Stack</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 3: E-COMMERCE ANALYSIS -->
+
+          <article class="project-card">
+
+            <div class="project-art">
+
+              <span>03 / PROJECT</span>
+
+              <div class="project-symbol">📊</div>
+
+              <small>MACHINE LEARNING · DATA ANALYSIS</small>
+
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">
+                MACHINE LEARNING PROJECT
+              </p>
+
+              <h3>E-commerce Data Analysis</h3>
+
+              <p>
+                An analytical project focused on understanding
+                e-commerce sales data and customer purchasing
+                patterns. It involves data cleaning, analysing
+                product performance, identifying sales trends
+                and extracting meaningful insights to support
+                better business decisions.
+              </p>
+
+              <div class="tag-list">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Data Analysis</span>
+                <span>Visualization</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="section" id="certifications">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">COURSES &amp; LEARNING</p>
+
+          <h2>
+            <span class="gradient-text">Certifications</span>
+          </h2>
+
+          <p>
+            Additional learning in AI, Data Science and Software Development.
+          </p>
+
+        </div>
+
+        <div class="cert-grid">
+
+          <article class="cert-card">
+
+            <span class="cert-number">01</span>
+
+            <div>
+              <h3>
+                Advanced Diploma in Artificial Intelligence and Data Science
+              </h3>
+              <p>CSC</p>
+            </div>
+
+          </article>
+
+
+          <article class="cert-card">
+
+            <span class="cert-number">02</span>
+
+            <div>
+              <h3>Data Analysis &amp; AI Tools</h3>
+              <p>RPS Academy</p>
+            </div>
+
+          </article>
+
+
+          <article class="cert-card">
+
+            <span class="cert-number">03</span>
+
+            <div>
+              <h3>Full Stack Development</h3>
+              <p>RPS Academy</p>
+            </div>
+
+          </article>
+
+
+          <article class="cert-card">
+
+            <span class="cert-number">04</span>
+
+            <div>
+              <h3>Generative AI</h3>
+              <p>
+                Tamil Nadu Advanced Technical Training Institute
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+      <div class="container contact-grid">
+
+        <div>
+
+          <p class="eyebrow">LET'S CONNECT</p>
+
+          <h2>
+            Let's create something<br>
+            <span class="gradient-text">meaningful.</span>
+          </h2>
+
+          <p class="contact-description">
+            I am looking forward to opportunities to gain practical
+            experience, improve my technical skills and contribute
+            to the field of technology and Artificial Intelligence.
+          </p>
+
+        </div>
+
+
+        <div class="contact-card">
+
+          <a href="mailto:laxsh041@gmail.com">
+
+            <span class="contact-icon">✉</span>
+
+            <span>
+              <small>EMAIL</small>
+              <strong>laxsh041@gmail.com</strong>
+            </span>
+
+            <b>↗</b>
+
+          </a>
+
+
+          <a href="tel:+917200265396">
+
+            <span class="contact-icon">☎</span>
+
+            <span>
+              <small>PHONE</small>
+              <strong>+91 7200265396</strong>
+            </span>
+
+            <b>↗</b>
+
+          </a>
+
+
+          <a href="https://www.linkedin.com/in/lakshmi-santhanam-143518316/"
+             target="_blank"
+             rel="noopener">
+
+            <span class="contact-icon">in</span>
+
+            <span>
+              <small>LINKEDIN</small>
+              <strong>Connect with me</strong>
+            </span>
+
+            <b>↗</b>
+
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <a class="logo" href="#home">
+        My Portfolio<span>.</span>
+      </a>
+
+      <p>
+        © 2026 Lakshmi S D
+      </p>
+
+      <a href="#home" class="back-top">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
